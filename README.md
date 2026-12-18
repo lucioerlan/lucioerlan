@@ -1,4 +1,4 @@
-![Erlan Lúcio · Staff Software Engineer · AI platforms and distributed systems](./assets/engineering.png)
+![Erlan Lúcio · Software Engineering Specialist · AI platforms and distributed systems](./assets/engineering.png)
 
 I build tools that help developers use language models in production. I work on model gateways, multi-agent workflows and the APIs that connect assistants to other tools.
 
