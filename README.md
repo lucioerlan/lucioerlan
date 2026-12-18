@@ -22,12 +22,6 @@ I built a streaming gateway that coordinates concurrency and spending across rep
 
 [Request lifecycle and cost model](https://github.com/lucioerlan/inference-gateway/blob/main/docs/design.md) · [Deployment and incident response](https://github.com/lucioerlan/inference-gateway/blob/main/docs/operations.md)
 
-### More projects and notes
-
-- [WhatsApp Chatbot](https://github.com/lucioerlan/Whatsapp-Chatbot) — A Node.js chatbot service with a REST API, PostgreSQL and Docker Compose.
-- [Architecture diagrams](https://gist.github.com/lucioerlan/b3c3e03bf3f2586120ef3fa9232f2ecd) — C4, sequence, component and activity diagrams in PlantUML.
-- [API caching and cloud costs](https://gist.github.com/lucioerlan/cc927c3109d5b2492f868a131af2eb93) — Examples of caching in Node.js and tradeoffs between database services.
-
 ## Engineering and mentoring
 
 I work mostly with Python, TypeScript, Node.js, Kubernetes, AWS and Google Cloud. I’ve also mentored more than 50 web development students across two cohorts.
