@@ -1,10 +1,10 @@
 # Erlan Lúcio
 
-**AI Platform Engineer · Software Engineer**
+**Staff Software Engineer · AI Platforms**
 
 I build tools that help developers use language models in production. I work on model gateways, multi-agent workflows and the APIs that connect assistants to other tools.
 
-I started in information security in 2015. Since then, I’ve built logistics software, chatbot tools and internal developer platforms. One question from my first job still shapes my work today. When a request fails halfway through, how do we know what actually happened?
+I started in information security in 2015. Since then, I’ve built logistics software, chatbot tools and internal developer platforms. I care about what happens when a request fails halfway through a distributed system. Can the client tell what finished? Can the team account for the work already done?
 
 ## What I’m building
 
@@ -14,11 +14,9 @@ I started in information security in 2015. Since then, I’ve built logistics so
      width="400"
      alt="Night Coding" />
 
-### [LLM Gateway Lab](https://github.com/lucioerlan/llm-gateway-lab)
+### [Inference Gateway](https://github.com/lucioerlan/inference-gateway)
 
-Two local providers produce four outcomes, all with HTTP 200. The tests show when a gateway can retry, how to recognize a partial response and when to return unused credits.
-
-Run `npm run demo` with Node.js 22 or newer. No API key is needed.
+I’m building a gateway for streaming model APIs. It started with a failure case I wanted to reproduce. The provider returned HTTP 200, sent half an answer and closed the connection. The gateway needs to preserve that partial answer without replaying it or losing track of the cost.
 
 ### More projects and notes
 
