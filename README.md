@@ -1,6 +1,6 @@
 ![Software Engineering Specialist · AI platforms and distributed systems](./assets/platform-banner.png)
 
-I design, build and deploy services for Agentes GB, Grupo Boticário’s internal platform for creating and running AI agents. My work spans the visual workflow editor, agent orchestration and Slack integration. I also work on the LLM gateway and the developer portal where teams manage model access, quotas and costs.
+I design, build and deploy services for Grupo Boticário’s internal AI agent platform. My work spans the visual workflow editor, agent orchestration and Slack integration. I also develop the LLM gateway and the portal where teams manage model access, quotas and costs.
 
 ## Certifications earned
 
