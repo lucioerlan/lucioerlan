@@ -1,14 +1,14 @@
-![Erlan Lúcio · Software Engineering Specialist](./assets/engineering.png)
+![Erlan Lúcio · Software Engineering Specialist · AI platforms and distributed systems](./assets/engineering.png)
 
-I work on AI platforms at Grupo Boticário. I started in information security in 2015 and still spend a good part of my time working with other teams on access, deployment and reliability.
+I build the generative AI platform at Grupo Boticário. Teams use a single API to reach models from different providers. I work with the developers using that API, from their first integration to tracking down failures in production.
 
-## Engineering and mentoring
+## AI platform engineering
 
-- **AI platforms.** I help teams integrate models through LiteLLM and Apigee, from their first SDK call to multi-agent workflows in production. One issue I worked on was recovering tool arguments and accounting for tokens when a stream ended early.
-- **Cloud and identity.** I configured federation between Amazon EKS and Google Cloud so workloads could call Vertex AI with temporary credentials. Our portal uses Microsoft Entra ID and MSAL, and the gateway integrates with Azure AI Foundry.
-- **Secure development.** I built a Backstage module for application teams to track vulnerabilities. I also worked with Secure Development and Red Team engineers on remediation and contributed to the Security Champions program.
+One issue I worked on was how to account for tokens when a stream ended early. I reproduced the failure with the teams’ SDKs and fixed the usage accounting in the gateway. I also work on model routing with LiteLLM and Apigee, agent workflows and tool integrations through MCP.
 
-I mentored web development students in the 2023 and 2024 cohorts of the Desenvolve program. We worked on React and Node.js applications, automated testing and observability.
+My background in security shapes how I design access to these systems. For example, I set up Workload Identity Federation so services running on Amazon EKS could call Vertex AI with short-lived credentials. The platform portal uses Microsoft Entra ID to authenticate users.
+
+I review designs and code with engineering teams. I also mentored more than 50 web development students in the 2023 and 2024 cohorts of the Desenvolve program.
 
 ## Certifications earned
 
