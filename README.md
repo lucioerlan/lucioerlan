@@ -1,6 +1,6 @@
 ![Software Engineering Specialist · AI platforms and distributed systems](./assets/platform-banner.png)
 
-I design, build and deploy AI infrastructure. My current work at Grupo Boticário spans the LLM gateway, agent orchestration and the portal teams use to manage access and costs. I also guide teams through design reviews and production rollouts.
+I design, build and deploy software for Grupo Boticário’s generative AI platform. Our LLM gateway connects applications to model providers’ APIs. I also build the services that coordinate AI agents and the portal where teams manage access, quotas and costs.
 
 ## Certifications earned
 
