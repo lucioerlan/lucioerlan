@@ -1,4 +1,4 @@
-![Erlan Lúcio · Software Engineering Specialist · AI platforms and distributed systems](./assets/engineering.png)
+![Software Engineering Specialist · AI platforms and distributed systems](./assets/engineering.png)
 
 I build the generative AI platform at Grupo Boticário. Teams use a single API to reach models from different providers. I work with the developers using that API, from their first integration to tracking down failures in production.
 
