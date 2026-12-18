@@ -1,6 +1,6 @@
 ![Software Engineering Specialist · AI platforms and distributed systems](./assets/platform-banner.png)
 
-I design, build and deploy software for Grupo Boticário’s generative AI platform. Our LLM gateway connects applications to model providers’ APIs. I also build the services that coordinate AI agents and the portal where teams manage access, quotas and costs.
+I design, build and deploy services for Agentes GB, Grupo Boticário’s internal platform for creating and running AI agents. My work spans the visual workflow editor, agent orchestration and Slack integration. I also work on the LLM gateway and the developer portal where teams manage model access, quotas and costs.
 
 ## Certifications earned
 
