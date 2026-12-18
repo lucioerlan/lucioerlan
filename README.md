@@ -10,3 +10,12 @@ I also mentored web development students in the 2023 and 2024 cohorts of the Des
 [Model Policy Plane](https://github.com/lucioerlan/model-policy-plane) · Authorization in Go
 
 [All repositories](https://github.com/lucioerlan?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/erlanlucio/) · [DEV](https://dev.to/erlan)
+
+## Certifications earned
+
+<p>
+  <img src="./assets/google-cloud-engineer.png" width="76" alt="Google Cloud Associate Cloud Engineer">
+  <img src="./assets/azure-developer.png" width="76" alt="Microsoft Certified Azure Developer Associate">
+  <img src="./assets/aws-developer.png" width="76" alt="AWS Certified Developer Associate">
+  <img src="./assets/github-actions.png" width="80" alt="GitHub Actions">
+</p>
