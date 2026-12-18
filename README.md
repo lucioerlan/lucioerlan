@@ -1,14 +1,12 @@
 ![Software Engineering Specialist · AI platforms and distributed systems](./assets/platform-banner.png)
 
-I build the generative AI platform at Grupo Boticário. Teams use a single API to reach models from different providers. I work with the developers using that API, from their first integration to tracking down failures in production.
+At Grupo Boticário, I help engineering teams take AI applications into production. My work on the shared platform covers the LLM gateway, agent workflows and the tools teams use to manage access and costs.
 
-## AI platform engineering
+## Where the platform ends and the application begins
 
-One issue I worked on was how to account for tokens when a stream ended early. I reproduced the failure with the teams’ SDKs and fixed the usage accounting in the gateway. I also work on model routing with LiteLLM and Apigee, agent workflows and tool integrations through MCP.
+A gateway can enforce a spending limit across replicas. Only the product team knows whether an answer from a different model is acceptable. In design reviews, we work out which decisions belong in the platform and which ones each application needs to control.
 
-My background in security shapes how I design access to these systems. For example, I set up Workload Identity Federation so services running on Amazon EKS could call Vertex AI with short-lived credentials. The platform portal uses Microsoft Entra ID to authenticate users.
-
-I review designs and code with engineering teams. I also mentored more than 50 web development students in the 2023 and 2024 cohorts of the Desenvolve program.
+That boundary also shapes my open-source work. In [Tenant Retrieval](https://github.com/lucioerlan/tenant-retrieval), the search service returns evidence tied to a specific document revision or reports that it found too little to cite. The application decides how to respond.
 
 ## Certifications earned
 
@@ -19,11 +17,4 @@ I review designs and code with engineering teams. I also mentored more than 50 w
   <img src="./assets/github-actions.png" width="80" alt="GitHub Actions">
 </p>
 
-## Selected projects
-
-[Inference Gateway](https://github.com/lucioerlan/inference-gateway) · Streaming and concurrency in JavaScript<br>
-[Inference Audit](https://github.com/lucioerlan/inference-audit) · Verifiable receipts in Rust<br>
-[Model Policy Plane](https://github.com/lucioerlan/model-policy-plane) · Authorization in Go<br>
-[Inference Ledger](https://github.com/lucioerlan/inference-ledger) · Inference costs in Python
-
-[All repositories](https://github.com/lucioerlan?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/erlanlucio/) · [DEV Community](https://dev.to/erlan)
+[LinkedIn](https://www.linkedin.com/in/erlanlucio/) · [DEV Community](https://dev.to/erlan)
