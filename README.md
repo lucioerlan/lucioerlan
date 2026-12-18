@@ -16,7 +16,11 @@ I started in information security in 2015. Since then, I’ve built logistics so
 
 ### [Inference Gateway](https://github.com/lucioerlan/inference-gateway)
 
-I’m building a gateway for streaming model APIs. It started with a failure case I wanted to reproduce. The provider returned HTTP 200, sent half an answer and closed the connection. The gateway needs to preserve that partial answer without replaying it or losing track of the cost.
+A model can return HTTP 200, send half an answer and close the connection. How should a gateway handle that without charging twice or replaying a partial reply?
+
+I built a streaming gateway that coordinates concurrency and spending across replicas with Valkey. It separates provider failures from client cancellations, keeps a reservation when usage is missing and exposes Prometheus metrics. A Helm chart defines autoscaling and network policies.
+
+[Request lifecycle and cost model](https://github.com/lucioerlan/inference-gateway/blob/main/docs/design.md) · [Deployment and incident response](https://github.com/lucioerlan/inference-gateway/blob/main/docs/operations.md)
 
 ### More projects and notes
 
