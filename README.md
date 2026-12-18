@@ -1,18 +1,48 @@
 ![Erlan Lúcio · Software Engineering Specialist · AI platforms and distributed systems](./assets/engineering.png)
 
-I build tools that help developers use language models in production. I work on model gateways, multi-agent workflows and the APIs that connect assistants to other tools.
+I build platforms that help engineering teams use language models. My work spans model gateways, multi-agent workflows, developer tools and cloud security.
 
-I started in information security in 2015. Since then, I’ve built logistics software, chatbot tools and internal developer platforms. I care about what happens when a request fails halfway through a distributed system. Can the client tell what finished? Can the team account for the work already done?
+I started in information security in 2015. Later I worked on logistics software, conversational products and internal platforms. One problem keeps coming up across those systems. When a request stops halfway through, what finished, who can retry it and what will it cost?
 
-## What I’m building
+## Six engineering decisions in an AI platform
 
-### [Inference Gateway](https://github.com/lucioerlan/inference-gateway)
+These independent projects explore different parts of that question. Each repository includes a Kubernetes deployment with Helm, design notes and an incident runbook. Start with the gateway and the telemetry canary to follow the same interrupted response from the server and client sides.
 
-A model can return HTTP 200, send half an answer and close the connection. How should a gateway handle that without charging twice or replaying a partial reply?
+### [Inference Gateway](https://github.com/lucioerlan/inference-gateway) · Streaming
 
-I built a streaming gateway that coordinates concurrency and spending across replicas with Valkey. It separates provider failures from client cancellations, keeps a reservation when usage is missing and exposes Prometheus metrics. A Helm chart defines autoscaling and network policies.
+**What if a model disconnects after sending the first token?** A Node.js gateway coordinates admission and spend across replicas using Valkey. It keeps a partial reply intact and reserves the cost when final usage is missing.
 
-[Request lifecycle and cost model](https://github.com/lucioerlan/inference-gateway/blob/main/docs/design.md) · [Deployment and incident response](https://github.com/lucioerlan/inference-gateway/blob/main/docs/operations.md)
+[Design](https://github.com/lucioerlan/inference-gateway/blob/main/docs/design.md) · [Helm](https://github.com/lucioerlan/inference-gateway/tree/main/chart) · [Operations](https://github.com/lucioerlan/inference-gateway/blob/main/docs/operations.md)
+
+### [Model Policy Plane](https://github.com/lucioerlan/model-policy-plane) · AI security
+
+**Can the model call a tool on behalf of this workload?** A Go authorizer checks the workload identity, tenant, destination and data classification. Signed policy bundles support shadow comparisons and gradual enforcement.
+
+[Design](https://github.com/lucioerlan/model-policy-plane/blob/main/docs/design.md) · [Helm](https://github.com/lucioerlan/model-policy-plane/tree/main/chart) · [Operations](https://github.com/lucioerlan/model-policy-plane/blob/main/docs/operations.md)
+
+### [Tenant Retrieval](https://github.com/lucioerlan/tenant-retrieval) · Data governance
+
+**What happens when two teams reuse a document ID?** PostgreSQL row policies isolate records. The API combines lexical and vector rankings, returns revisioned citations and abstains when evidence is weak.
+
+[Design](https://github.com/lucioerlan/tenant-retrieval/blob/main/docs/design.md) · [Helm](https://github.com/lucioerlan/tenant-retrieval/tree/main/chart) · [Operations](https://github.com/lucioerlan/tenant-retrieval/blob/main/docs/operations.md)
+
+### [Inference Telemetry](https://github.com/lucioerlan/inference-telemetry) · Observability
+
+**How many HTTP 200 responses actually finish?** A Go canary times first content and checks the final stream marker. Prometheus measures error budget consumption. OpenTelemetry traces connect failures to specific phases.
+
+[Design](https://github.com/lucioerlan/inference-telemetry/blob/main/docs/design.md) · [Helm](https://github.com/lucioerlan/inference-telemetry/tree/main/chart) · [Operations](https://github.com/lucioerlan/inference-telemetry/blob/main/docs/operations.md)
+
+### [Inference Ledger](https://github.com/lucioerlan/inference-ledger) · FinOps
+
+**Why did a provider invoice change after the day closed?** A PostgreSQL journal accounts for delayed events, rate changes and corrections. Token spend and infrastructure costs from reviewed OpenCost exports stay separate.
+
+[Design](https://github.com/lucioerlan/inference-ledger/blob/main/docs/design.md) · [Helm](https://github.com/lucioerlan/inference-ledger/tree/main/chart) · [Operations](https://github.com/lucioerlan/inference-ledger/blob/main/docs/operations.md)
+
+### [Model Release Gate](https://github.com/lucioerlan/model-release-gate) · Model delivery
+
+**Can a better average hide a regression for one group?** Paired evaluations compare quality, privacy, cost and latency. An Argo workflow uses those results to gate a KServe canary, check live metrics and roll back a change.
+
+[Design](https://github.com/lucioerlan/model-release-gate/blob/main/docs/design.md) · [Helm](https://github.com/lucioerlan/model-release-gate/tree/main/chart) · [Operations](https://github.com/lucioerlan/model-release-gate/blob/main/docs/operations.md)
 
 ## Engineering and mentoring
 
