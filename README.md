@@ -1,12 +1,19 @@
 ![Erlan Lúcio · Software Engineering Specialist · AI platforms and distributed systems](./assets/engineering.png)
 
-I build platforms that help engineering teams use language models. My work spans model gateways, multi-agent workflows, developer tools and cloud security.
+I’m Erlan Lúcio, a software engineering specialist at Grupo Boticário. I started my career in information security in 2015. Since then, I’ve worked on logistics software, chatbot development tools and internal platforms for engineering teams.
 
-I started in information security in 2015. Later I worked on logistics software, conversational products and internal platforms. One problem keeps coming up across those systems. When a request stops halfway through, what finished, who can retry it and what will it cost?
+## AI platforms and software engineering
 
-## Six engineering decisions in an AI platform
+**Python · TypeScript · Node.js · Kubernetes · AWS · Google Cloud · Azure**
 
-These independent projects explore different parts of that question. Each repository includes a Kubernetes deployment with Helm, design notes and an incident runbook. Start with the gateway and the telemetry canary to follow the same interrupted response from the server and client sides.
+- Development of an LLM gateway with LiteLLM and Apigee, integrating models available through Vertex AI and Azure AI Foundry.
+- Implementation of multi-agent workflows, from the visual editor to the services responsible for orchestration and execution state.
+- Integration of AI assistants with internal tools through MCP and development of RAG workflows for document retrieval.
+- Collaboration with development and security teams on application access, vulnerability management and code reviews.
+
+## Personal projects
+
+These six repositories document my own implementations. Each includes a Helm chart, architecture decisions and a guide for operating the service on Kubernetes.
 
 ### [Inference Gateway](https://github.com/lucioerlan/inference-gateway) · Streaming
 
@@ -46,7 +53,7 @@ These independent projects explore different parts of that question. Each reposi
 
 ## Engineering and mentoring
 
-I work mostly with Python, TypeScript, Node.js, Kubernetes, AWS and Google Cloud. I’ve also mentored more than 50 web development students across two cohorts.
+I mentored web development students in the 2023 and 2024 cohorts of Grupo Boticário’s Desenvolve program. We worked on applications with React.js and Node.js, automated testing and observability in distributed systems.
 
 ## Certifications earned
 
