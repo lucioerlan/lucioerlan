@@ -1,18 +1,10 @@
-# Erlan Lúcio
-
-**Staff Software Engineer · AI Platforms**
+![Erlan Lúcio · Staff Software Engineer · AI platforms and distributed systems](./assets/engineering.png)
 
 I build tools that help developers use language models in production. I work on model gateways, multi-agent workflows and the APIs that connect assistants to other tools.
 
 I started in information security in 2015. Since then, I’ve built logistics software, chatbot tools and internal developer platforms. I care about what happens when a request fails halfway through a distributed system. Can the client tell what finished? Can the team account for the work already done?
 
 ## What I’m building
-
-<!-- Night-Coding GIF -->
-<img src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif"
-     align="right"
-     width="400"
-     alt="Night Coding" />
 
 ### [Inference Gateway](https://github.com/lucioerlan/inference-gateway)
 
